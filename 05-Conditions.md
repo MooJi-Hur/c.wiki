@@ -1,5 +1,3 @@
-## Conditions
-
 ### If
 ```c
 #include <stdio.h>
