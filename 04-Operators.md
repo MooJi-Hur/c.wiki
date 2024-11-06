@@ -1,5 +1,3 @@
-## Operators
-
 ### 대입 연산자
 ```c
 #include <stdio.h>
