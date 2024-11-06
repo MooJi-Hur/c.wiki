@@ -1,5 +1,3 @@
-## Hello, world!
-
 ### [C/C++ for Visual Studio Code](https://code.visualstudio.com/docs/languages/cpp)
 
 ### C++ 언어의 특징
